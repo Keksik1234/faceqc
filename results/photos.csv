@@ -1,0 +1,7 @@
+﻿file;verdict;iqs;faces;time_ms;ied;face_share;margin;yaw;pitch;roll;sharpness;brightness;contrast;overexposure;underexposure;uniformity;dynamic_range;noise;occlusion;eyes_open;mouth_open;blockiness;background
+Collins.jpg;warn;99.0;1;195;149.3217;;;3.1671;;;0.1186;0.6711;;;;;;;0.0038;;;;
+Collins_blur.jpg;fail;51.6;1;114;153.2756;;;1.8996;;;0.0149;0.6523;;;;;;;0.0001;;;;
+Collins_jpeg.jpg;pass;95.5;1;115;152.0627;;;5.7574;;;0.8182;0.6704;;;;;;;0.2083;;;;
+Hopper.jpg;pass;98.2;1;110;124.3572;;;1.9186;;;0.9607;0.5517;;;;;;;0.0962;;;;
+Hopper_blur.jpg;fail;50.7;1;116;118.1748;;;6.5273;;;0.0158;0.5632;;;;;;;0.0353;;;;
+Hopper_jpeg.jpg;pass;97.7;1;117;122.8384;;;1.3413;;;1.5292;0.5264;;;;;;;0.1310;;;;

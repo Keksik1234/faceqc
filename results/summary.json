@@ -1,0 +1,24 @@
+{
+ "total": 75,
+ "correct_accept": 35,
+ "false_reject": 1,
+ "correct_reject": 36,
+ "false_accept": 3,
+ "accuracy_percent": 94.67,
+ "far_percent": 7.69,
+ "frr_percent": 2.78,
+ "accuracy_ci": [
+  87.1,
+  97.9
+ ],
+ "far_ci": [
+  2.7,
+  20.3
+ ],
+ "frr_ci": [
+  0.5,
+  14.2
+ ],
+ "time_mean_ms": 180.0,
+ "time_p95_ms": 213.0
+}

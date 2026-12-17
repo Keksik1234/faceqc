@@ -1,0 +1,151 @@
+file,condition,level,severity,expected,split,note
+good_0_001.png,good,0,0,pass,calibration,без искажений
+good_0_002.png,good,0,0,pass,calibration,без искажений
+good_0_003.png,good,0,0,pass,calibration,без искажений
+good_0_004.png,good,0,0,pass,test,без искажений
+good_0_005.png,good,0,0,pass,test,без искажений
+good_0_006.png,good,0,0,pass,test,без искажений
+gauss_blur_1_001.png,gauss_blur,1,1,pass,calibration,"размытие по Гауссу, r=1.5"
+gauss_blur_1_002.png,gauss_blur,1,1,pass,calibration,"размытие по Гауссу, r=1.5"
+gauss_blur_1_003.png,gauss_blur,1,1,pass,calibration,"размытие по Гауссу, r=1.5"
+gauss_blur_1_004.png,gauss_blur,1,1,pass,test,"размытие по Гауссу, r=1.5"
+gauss_blur_1_005.png,gauss_blur,1,1,pass,test,"размытие по Гауссу, r=1.5"
+gauss_blur_1_006.png,gauss_blur,1,1,pass,test,"размытие по Гауссу, r=1.5"
+gauss_blur_2_001.png,gauss_blur,2,2,fail,calibration,"размытие по Гауссу, r=4.0"
+gauss_blur_2_002.png,gauss_blur,2,2,fail,calibration,"размытие по Гауссу, r=4.0"
+gauss_blur_2_003.png,gauss_blur,2,2,fail,calibration,"размытие по Гауссу, r=4.0"
+gauss_blur_2_004.png,gauss_blur,2,2,fail,test,"размытие по Гауссу, r=4.0"
+gauss_blur_2_005.png,gauss_blur,2,2,fail,test,"размытие по Гауссу, r=4.0"
+gauss_blur_2_006.png,gauss_blur,2,2,fail,test,"размытие по Гауссу, r=4.0"
+motion_blur_1_001.png,motion_blur,1,1,pass,calibration,смаз движения 7 px по горизонтали
+motion_blur_1_002.png,motion_blur,1,1,pass,calibration,смаз движения 7 px по горизонтали
+motion_blur_1_003.png,motion_blur,1,1,pass,calibration,смаз движения 7 px по горизонтали
+motion_blur_1_004.png,motion_blur,1,1,pass,test,смаз движения 7 px по горизонтали
+motion_blur_1_005.png,motion_blur,1,1,pass,test,смаз движения 7 px по горизонтали
+motion_blur_1_006.png,motion_blur,1,1,pass,test,смаз движения 7 px по горизонтали
+motion_blur_2_001.png,motion_blur,2,2,fail,calibration,смаз движения 18 px по горизонтали
+motion_blur_2_002.png,motion_blur,2,2,fail,calibration,смаз движения 18 px по горизонтали
+motion_blur_2_003.png,motion_blur,2,2,fail,calibration,смаз движения 18 px по горизонтали
+motion_blur_2_004.png,motion_blur,2,2,fail,test,смаз движения 18 px по горизонтали
+motion_blur_2_005.png,motion_blur,2,2,fail,test,смаз движения 18 px по горизонтали
+motion_blur_2_006.png,motion_blur,2,2,fail,test,смаз движения 18 px по горизонтали
+jpeg_1_001.png,jpeg,1,1,pass,calibration,"JPEG-сжатие, качество 65"
+jpeg_1_002.png,jpeg,1,1,pass,calibration,"JPEG-сжатие, качество 65"
+jpeg_1_003.png,jpeg,1,1,pass,calibration,"JPEG-сжатие, качество 65"
+jpeg_1_004.png,jpeg,1,1,pass,test,"JPEG-сжатие, качество 65"
+jpeg_1_005.png,jpeg,1,1,pass,test,"JPEG-сжатие, качество 65"
+jpeg_1_006.png,jpeg,1,1,pass,test,"JPEG-сжатие, качество 65"
+jpeg_2_001.png,jpeg,2,2,fail,calibration,"JPEG-сжатие, качество 35"
+jpeg_2_002.png,jpeg,2,2,fail,calibration,"JPEG-сжатие, качество 35"
+jpeg_2_003.png,jpeg,2,2,fail,calibration,"JPEG-сжатие, качество 35"
+jpeg_2_004.png,jpeg,2,2,fail,test,"JPEG-сжатие, качество 35"
+jpeg_2_005.png,jpeg,2,2,fail,test,"JPEG-сжатие, качество 35"
+jpeg_2_006.png,jpeg,2,2,fail,test,"JPEG-сжатие, качество 35"
+noise_1_001.png,noise,1,1,pass,calibration,"гауссов шум, СКО 6"
+noise_1_002.png,noise,1,1,pass,calibration,"гауссов шум, СКО 6"
+noise_1_003.png,noise,1,1,pass,calibration,"гауссов шум, СКО 6"
+noise_1_004.png,noise,1,1,pass,test,"гауссов шум, СКО 6"
+noise_1_005.png,noise,1,1,pass,test,"гауссов шум, СКО 6"
+noise_1_006.png,noise,1,1,pass,test,"гауссов шум, СКО 6"
+noise_2_001.png,noise,2,2,fail,calibration,"гауссов шум, СКО 16"
+noise_2_002.png,noise,2,2,fail,calibration,"гауссов шум, СКО 16"
+noise_2_003.png,noise,2,2,fail,calibration,"гауссов шум, СКО 16"
+noise_2_004.png,noise,2,2,fail,test,"гауссов шум, СКО 16"
+noise_2_005.png,noise,2,2,fail,test,"гауссов шум, СКО 16"
+noise_2_006.png,noise,2,2,fail,test,"гауссов шум, СКО 16"
+dark_1_001.png,dark,1,1,pass,calibration,"затемнение, яркость x0.55"
+dark_1_002.png,dark,1,1,pass,calibration,"затемнение, яркость x0.55"
+dark_1_003.png,dark,1,1,pass,calibration,"затемнение, яркость x0.55"
+dark_1_004.png,dark,1,1,pass,test,"затемнение, яркость x0.55"
+dark_1_005.png,dark,1,1,pass,test,"затемнение, яркость x0.55"
+dark_1_006.png,dark,1,1,pass,test,"затемнение, яркость x0.55"
+dark_2_001.png,dark,2,2,fail,calibration,"затемнение, яркость x0.35"
+dark_2_002.png,dark,2,2,fail,calibration,"затемнение, яркость x0.35"
+dark_2_003.png,dark,2,2,fail,calibration,"затемнение, яркость x0.35"
+dark_2_004.png,dark,2,2,fail,test,"затемнение, яркость x0.35"
+dark_2_005.png,dark,2,2,fail,test,"затемнение, яркость x0.35"
+dark_2_006.png,dark,2,2,fail,test,"затемнение, яркость x0.35"
+bright_1_001.png,bright,1,1,pass,calibration,"пересвет, яркость x1.45"
+bright_1_002.png,bright,1,1,pass,calibration,"пересвет, яркость x1.45"
+bright_1_003.png,bright,1,1,pass,calibration,"пересвет, яркость x1.45"
+bright_1_004.png,bright,1,1,pass,test,"пересвет, яркость x1.45"
+bright_1_005.png,bright,1,1,pass,test,"пересвет, яркость x1.45"
+bright_1_006.png,bright,1,1,pass,test,"пересвет, яркость x1.45"
+bright_2_001.png,bright,2,2,fail,calibration,"пересвет, яркость x1.75"
+bright_2_002.png,bright,2,2,fail,calibration,"пересвет, яркость x1.75"
+bright_2_003.png,bright,2,2,fail,calibration,"пересвет, яркость x1.75"
+bright_2_004.png,bright,2,2,fail,test,"пересвет, яркость x1.75"
+bright_2_005.png,bright,2,2,fail,test,"пересвет, яркость x1.75"
+bright_2_006.png,bright,2,2,fail,test,"пересвет, яркость x1.75"
+uneven_light_1_001.png,uneven_light,1,1,pass,calibration,"неравномерный свет, градиент +-25%"
+uneven_light_1_002.png,uneven_light,1,1,pass,calibration,"неравномерный свет, градиент +-25%"
+uneven_light_1_003.png,uneven_light,1,1,pass,calibration,"неравномерный свет, градиент +-25%"
+uneven_light_1_004.png,uneven_light,1,1,pass,test,"неравномерный свет, градиент +-25%"
+uneven_light_1_005.png,uneven_light,1,1,pass,test,"неравномерный свет, градиент +-25%"
+uneven_light_1_006.png,uneven_light,1,1,pass,test,"неравномерный свет, градиент +-25%"
+uneven_light_2_001.png,uneven_light,2,2,fail,calibration,"неравномерный свет, градиент +-45%"
+uneven_light_2_002.png,uneven_light,2,2,fail,calibration,"неравномерный свет, градиент +-45%"
+uneven_light_2_003.png,uneven_light,2,2,fail,calibration,"неравномерный свет, градиент +-45%"
+uneven_light_2_004.png,uneven_light,2,2,fail,test,"неравномерный свет, градиент +-45%"
+uneven_light_2_005.png,uneven_light,2,2,fail,test,"неравномерный свет, градиент +-45%"
+uneven_light_2_006.png,uneven_light,2,2,fail,test,"неравномерный свет, градиент +-45%"
+yaw_1_001.png,yaw,1,1,pass,calibration,"поворот головы (yaw), перекос 0.25"
+yaw_1_002.png,yaw,1,1,pass,calibration,"поворот головы (yaw), перекос 0.25"
+yaw_1_003.png,yaw,1,1,pass,calibration,"поворот головы (yaw), перекос 0.25"
+yaw_1_004.png,yaw,1,1,pass,test,"поворот головы (yaw), перекос 0.25"
+yaw_1_005.png,yaw,1,1,pass,test,"поворот головы (yaw), перекос 0.25"
+yaw_1_006.png,yaw,1,1,pass,test,"поворот головы (yaw), перекос 0.25"
+yaw_2_001.png,yaw,2,2,fail,calibration,"поворот головы (yaw), перекос 0.45"
+yaw_2_002.png,yaw,2,2,fail,calibration,"поворот головы (yaw), перекос 0.45"
+yaw_2_003.png,yaw,2,2,fail,calibration,"поворот головы (yaw), перекос 0.45"
+yaw_2_004.png,yaw,2,2,fail,test,"поворот головы (yaw), перекос 0.45"
+yaw_2_005.png,yaw,2,2,fail,test,"поворот головы (yaw), перекос 0.45"
+yaw_2_006.png,yaw,2,2,fail,test,"поворот головы (yaw), перекос 0.45"
+roll_1_001.png,roll,1,1,pass,calibration,наклон головы (roll) 12 град.
+roll_1_002.png,roll,1,1,pass,calibration,наклон головы (roll) 12 град.
+roll_1_003.png,roll,1,1,pass,calibration,наклон головы (roll) 12 град.
+roll_1_004.png,roll,1,1,pass,test,наклон головы (roll) 12 град.
+roll_1_005.png,roll,1,1,pass,test,наклон головы (roll) 12 град.
+roll_1_006.png,roll,1,1,pass,test,наклон головы (roll) 12 град.
+roll_2_001.png,roll,2,2,fail,calibration,наклон головы (roll) 30 град.
+roll_2_002.png,roll,2,2,fail,calibration,наклон головы (roll) 30 град.
+roll_2_003.png,roll,2,2,fail,calibration,наклон головы (roll) 30 град.
+roll_2_004.png,roll,2,2,fail,test,наклон головы (roll) 30 град.
+roll_2_005.png,roll,2,2,fail,test,наклон головы (roll) 30 град.
+roll_2_006.png,roll,2,2,fail,test,наклон головы (roll) 30 град.
+lowres_1_001.png,lowres,1,1,pass,calibration,низкое разрешение 480x600
+lowres_1_002.png,lowres,1,1,pass,calibration,низкое разрешение 480x600
+lowres_1_003.png,lowres,1,1,pass,calibration,низкое разрешение 480x600
+lowres_1_004.png,lowres,1,1,pass,test,низкое разрешение 480x600
+lowres_1_005.png,lowres,1,1,pass,test,низкое разрешение 480x600
+lowres_1_006.png,lowres,1,1,pass,test,низкое разрешение 480x600
+lowres_2_001.png,lowres,2,2,fail,calibration,низкое разрешение 320x400
+lowres_2_002.png,lowres,2,2,fail,calibration,низкое разрешение 320x400
+lowres_2_003.png,lowres,2,2,fail,calibration,низкое разрешение 320x400
+lowres_2_004.png,lowres,2,2,fail,test,низкое разрешение 320x400
+lowres_2_005.png,lowres,2,2,fail,test,низкое разрешение 320x400
+lowres_2_006.png,lowres,2,2,fail,test,низкое разрешение 320x400
+occlusion_1_001.png,occlusion,1,1,pass,calibration,перекрытие нижней части лица 25%
+occlusion_1_002.png,occlusion,1,1,pass,calibration,перекрытие нижней части лица 25%
+occlusion_1_003.png,occlusion,1,1,pass,calibration,перекрытие нижней части лица 25%
+occlusion_1_004.png,occlusion,1,1,pass,test,перекрытие нижней части лица 25%
+occlusion_1_005.png,occlusion,1,1,pass,test,перекрытие нижней части лица 25%
+occlusion_1_006.png,occlusion,1,1,pass,test,перекрытие нижней части лица 25%
+occlusion_2_001.png,occlusion,2,2,fail,calibration,перекрытие нижней части лица 55%
+occlusion_2_002.png,occlusion,2,2,fail,calibration,перекрытие нижней части лица 55%
+occlusion_2_003.png,occlusion,2,2,fail,calibration,перекрытие нижней части лица 55%
+occlusion_2_004.png,occlusion,2,2,fail,test,перекрытие нижней части лица 55%
+occlusion_2_005.png,occlusion,2,2,fail,test,перекрытие нижней части лица 55%
+occlusion_2_006.png,occlusion,2,2,fail,test,перекрытие нижней части лица 55%
+multi_face_2_001.png,multi_face,2,2,fail,calibration,второе лицо 60% масштаба в правом верхнем углу
+multi_face_2_002.png,multi_face,2,2,fail,calibration,второе лицо 60% масштаба в правом верхнем углу
+multi_face_2_003.png,multi_face,2,2,fail,calibration,второе лицо 60% масштаба в правом верхнем углу
+multi_face_2_004.png,multi_face,2,2,fail,test,второе лицо 60% масштаба в правом верхнем углу
+multi_face_2_005.png,multi_face,2,2,fail,test,второе лицо 60% масштаба в правом верхнем углу
+multi_face_2_006.png,multi_face,2,2,fail,test,второе лицо 60% масштаба в правом верхнем углу
+no_face_2_001.png,no_face,2,2,fail,calibration,лицо отсутствует: только фон и плечи
+no_face_2_002.png,no_face,2,2,fail,calibration,лицо отсутствует: только фон и плечи
+no_face_2_003.png,no_face,2,2,fail,calibration,лицо отсутствует: только фон и плечи
+no_face_2_004.png,no_face,2,2,fail,test,лицо отсутствует: только фон и плечи
+no_face_2_005.png,no_face,2,2,fail,test,лицо отсутствует: только фон и плечи
+no_face_2_006.png,no_face,2,2,fail,test,лицо отсутствует: только фон и плечи
